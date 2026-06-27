@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techfest 2050: Gateway to the Future | IIT Bombay</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-canvas" id="heroCanvas"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-word">TECHFEST</span>
+                <span class="title-number">2050</span>
+            </h1>
+            <p class="hero-subtitle">Gateway to the Future</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="document.getElementById('sections').scrollIntoView({behavior: 'smooth'})">
+                    Explore Now
+                </button>
+                <button class="btn btn-secondary" onclick="document.getElementById('finale').scrollIntoView({behavior: 'smooth'})">
+                    Event Portal
+                </button>
+            </div>
+            <div class="scroll-indicator">
+                <span class="scroll-text">Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+        <div class="floating-particles" id="particles"></div>
+    </section>
+
+    <!-- TECH STATS -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">Innovation Projects</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="1000">0</div>
+                <div class="stat-label">Participants</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="24">0</div>
+                <div class="stat-label">Hour Event</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">Tech Workshops</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN SECTIONS -->
+    <div id="sections">
+        <!-- AI REVOLUTION -->
+        <section class="tech-section ai-section">
+            <div class="section-content">
+                <div class="section-text">
+                    <h2 class="section-title">AI Revolution</h2>
+                    <p class="section-description">
+                        Explore cutting-edge artificial intelligence technologies reshaping our world. From neural networks to quantum computing, witness the future of human-machine collaboration.
+                    </p>
+                    <div class="tech-features">
+                        <div class="feature-tag">Machine Learning</div>
+                        <div class="feature-tag">Deep Learning</div>
+                        <div class="feature-tag">Neural Networks</div>
+                        <div class="feature-tag">Quantum AI</div>
+                    </div>
+                </div>
+                <div class="section-visual">
+                    <div class="hologram-card" id="aiHolo"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROBOTICS NEXUS -->
+        <section class="tech-section robotics-section">
+            <div class="section-content">
+                <div class="section-visual">
+                    <div class="hologram-card" id="roboticsHolo"></div>
+                </div>
+                <div class="section-text">
+                    <h2 class="section-title">Robotics Nexus</h2>
+                    <p class="section-description">
+                        Autonomous robots, humanoids, and swarm intelligence converge. Experience the next generation of robotics transforming industries and society.
+                    </p>
+                    <div class="tech-features">
+                        <div class="feature-tag">Autonomous Systems</div>
+                        <div class="feature-tag">Humanoids</div>
+                        <div class="feature-tag">Swarm Tech</div>
+                        <div class="feature-tag">Industrial Robots</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPACE TECHNOLOGY -->
+        <section class="tech-section space-section">
+            <div class="section-content">
+                <div class="section-text">
+                    <h2 class="section-title">Space Frontier</h2>
+                    <p class="section-description">
+                        Journey beyond Earth. Satellite technology, space exploration, and the future of interplanetary civilization await your discovery.
+                    </p>
+                    <div class="tech-features">
+                        <div class="feature-tag">Satellites</div>
+                        <div class="feature-tag">Space Craft</div>
+                        <div class="feature-tag">Orbital Systems</div>
+                        <div class="feature-tag">ExoPlanets</div>
+                    </div>
+                </div>
+                <div class="section-visual">
+                    <div class="hologram-card" id="spaceHolo"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SMART CITIES -->
+        <section class="tech-section smartcity-section">
+            <div class="section-content">
+                <div class="section-visual">
+                    <div class="hologram-card" id="cityHolo"></div>
+                </div>
+                <div class="section-text">
+                    <h2 class="section-title">Smart Cities</h2>
+                    <p class="section-description">
+                        IoT, 5G networks, and urban innovation create intelligent ecosystems. Build sustainable, connected cities of tomorrow.
+                    </p>
+                    <div class="tech-features">
+                        <div class="feature-tag">IoT Systems</div>
+                        <div class="feature-tag">5G Networks</div>
+                        <div class="feature-tag">Smart Infrastructure</div>
+                        <div class="feature-tag">Sustainability</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INNOVATION LAB -->
+        <section class="tech-section innovation-section">
+            <div class="section-content">
+                <div class="section-text">
+                    <h2 class="section-title">Innovation Lab</h2>
+                    <p class="section-description">
+                        Breakthrough technologies, biotech, nanotechnology, and emerging sciences converge. Shape the future with your ideas.
+                    </p>
+                    <div class="tech-features">
+                        <div class="feature-tag">Biotech</div>
+                        <div class="feature-tag">Nanotech</div>
+                        <div class="feature-tag">Quantum Tech</div>
+                        <div class="feature-tag">Emerging Tech</div>
+                    </div>
+                </div>
+                <div class="section-visual">
+                    <div class="hologram-card" id="innovationHolo"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- GRAND FINALE -->
+    <section class="finale" id="finale">
+        <div class="finale-background">
+            <div class="portal-wrapper">
+                <div class="portal" id="portal">
+                    <div class="portal-core"></div>
+                    <div class="portal-ring"></div>
+                    <div class="portal-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="finale-content">
+            <h2 class="finale-title">Welcome to the Future</h2>
+            <p class="finale-subtitle">Join Techfest 2050: Where Innovation Becomes Reality</p>
+            <button class="btn btn-finale" onclick="handleRegisterClick()">Register Now</button>
+            <div class="finale-stats">
+                <span class="finale-stat">Apply Today</span>
+                <span class="finale-stat">Transform Tomorrow</span>
+                <span class="finale-stat">Lead the Future</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2050 IIT Bombay Techfest. Powered by Future Technologies.</p>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#sections">Explore</a>
+                <a href="#finale">Events</a>
+            </div>
+        </div>
+        <div class="glitch" data-text="The Future is Now">The Future is Now</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
